@@ -1,0 +1,10 @@
+{
+  "id": 191066419,
+  "created_at": "2026-12-09T23:35:50.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["rk8s", "blockqr", "ggfast"]
+}
