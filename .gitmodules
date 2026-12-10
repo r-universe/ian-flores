@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/ian-flores/ian-flores.r-universe.dev
 	branch = HEAD
+[submodule "blockqr"]
+	path = blockqr
+	url = https://github.com/ian-flores/blockqr
 [submodule "ggfast"]
 	path = ggfast
 	url = https://github.com/ian-flores/ggfast
